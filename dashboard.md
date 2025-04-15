@@ -1,1 +1,0 @@
-![](<img width="410" alt="image" src="https://github.com/user-attachments/assets/d93f99e6-4e92-427a-b4f3-5662141abe54" />)
